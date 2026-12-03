@@ -13,7 +13,7 @@
 Most AI apps share one pattern: a text box and scrolling bubbles. BLISS treats the AI conversation as a designed instrument, from a designer who has spent 20+ years watching people use control panels in real homes and rooms.
 
 ## Designer
-Ovi Demetrian, hardware-aware interface designer, Phoenix, Arizona. He sets the UX; Claude builds the UI to his spec.
+Ovi Demetrian, hardware-aware UI/UX designer, Phoenix, Arizona. He sets the UX; Claude builds the UI to his spec.
 
 ## Links
 - Live app: https://ovidemetrian.github.io/BLISS/
