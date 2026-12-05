@@ -35,3 +35,6 @@ Concept and UX by **Ovi Demetrian** · Media Content Delivery, LLC · Phoenix, A
 UI built with Claude. Panels "Ovi style".
 
 © 2026 Ovidiu Demetrian. All rights reserved.
+
+## License
+© 2026 Ovidiu Demetrian (Ovi) / Media Content Delivery LLC. All rights reserved. See [LICENSE](LICENSE). No reuse, redistribution or AI training without written permission.
